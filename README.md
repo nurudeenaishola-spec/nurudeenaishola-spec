@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://nurudeen-ishola.netlify.app">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Computer+Engineering+Student+%40+OAU%2C+Ile-Ife;Full-Stack+Web+Developer+%26+Python+Software+Builder;Building+Responsive+Web+Apps%2C+REST+APIs+%26+Data+Analytics;Turning+Ideas+into+Clean%2C+Functional+Digital+Products" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Computer+Engineering+Student+%40+OAU%2C+Ile-Ife;Full-Stack+Web+Developer+%26+Python+Software+Builder;Building+Responsive+Web+Apps%2C+REST+APIs+%26+ML+Analytics;Turning+Ideas+into+Clean%2C+Functional+Digital+Products" alt="Typing SVG" />
   </a>
 </p>
 
@@ -27,10 +27,10 @@
 
 <img align="right" width="300" src="./assets/dev-workspace.png" alt="Developer coding at dual-monitor desk" />
 
-- 🔭 **Currently building:** Gamified productivity web suites, full-stack Node.js/Express applications, and Python data & academic utilities.
-- 🛠️ **Hands-on with:** HTML5, CSS3, Tailwind CSS, JavaScript (ES6+), Node.js & Express.js, Python, NumPy, Pandas, and Matplotlib.
+- 🔭 **Currently building:** Gamified PWA productivity dashboards, full-stack Node.js/Express applications, and Python data &amp; predictive ML utilities.
+- 🛠️ **Hands-on with:** HTML5, CSS3, Tailwind CSS, JavaScript (ES6+), Node.js &amp; Express 5, Python, NumPy, Pandas, Matplotlib, scikit-learn, and Streamlit.
 - 🎓 **Education & Open Source:** Studying **Computer Engineering at Obafemi Awolowo University (OAU)** and contributing to campus open-source tools like **[OAUMods](https://oaumods.vercel.app)**.
-- 🎯 **Interests:** Full-Stack Web Engineering, Data Analysis & Visualisation, Developer Utilities, Responsive UI Craft, and Computer Systems.
+- 🎯 **Interests:** Full-Stack Web Engineering, Applied Machine Learning &amp; EDA, Developer Utilities, Responsive UI Craft, and Computer Systems.
 - ⚡ **Motto:** Always learning. Always building.
 
 **🌟 Reach Me on:**
@@ -49,7 +49,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,js,html,css,tailwind,nodejs,express,git,github,netlify,vercel,vscode&perline=6" alt="Languages and Tools" />
+    <img src="https://skillicons.dev/icons?i=py,js,html,css,tailwind,nodejs,express,sklearn,git,github,netlify,vercel,vscode&perline=7" alt="Languages and Tools" />
   </a>
 </p>
 
@@ -65,8 +65,8 @@
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
   <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=black" alt="Netlify" />
   <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render" />
   <img src="https://img.shields.io/badge/Git_%26_GitHub-181717?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Git & GitHub" />
@@ -80,8 +80,8 @@
   <tr>
     <td width="50%" valign="top">
       <h4>⚡ Apex Space — Productivity Dashboard</h4>
-      <p>Sleek, <strong>gamified web dashboard and productivity suite</strong> featuring dynamic SVG progress rings, daily streak tracking, task &amp; schedule managers, custom themes, and mobile-first fullscreen navigation.</p>
-      <p><code>HTML5</code> · <code>Tailwind CSS</code> · <code>Vanilla JS</code> · <code>PWA Ready</code></p>
+      <p>Gamified <strong>PWA productivity suite</strong> with 1-click Guest Demo, SHA-256 local auth, dynamic SVG progress ring, habit &amp; schedule trackers, Open-Meteo weather, JSON backup, and an integrated <strong>5.0 CGPA calculator</strong>.</p>
+      <p><code>HTML5</code> · <code>Tailwind CSS</code> · <code>Vanilla JS</code> · <code>PWA</code></p>
       <p>
         <a href="https://my-productivity-hub-2026.netlify.app/"><img src="https://img.shields.io/badge/Live_Demo-38BDF8?style=flat-square&logo=netlify&logoColor=0D1117" alt="Live Demo" /></a>
         <a href="https://github.com/nurudeenaishola-spec/Productivity-Dashboard"><img src="https://img.shields.io/badge/Source_Code-1E293B?style=flat-square&logo=github&logoColor=FFFFFF" alt="Source Code" /></a>
@@ -89,8 +89,8 @@
     </td>
     <td width="50%" valign="top">
       <h4>🍔 TastyByte — Restaurant Web App</h4>
-      <p>Responsive <strong>full-stack restaurant storefront &amp; booking platform</strong> with interactive category filtering, Express REST API table reservations, and a real-time staff <code>/admin</code> dashboard.</p>
-      <p><code>Node.js</code> · <code>Express 5</code> · <code>REST API</code> · <code>JavaScript</code></p>
+      <p>Full-stack <strong>restaurant storefront &amp; booking platform</strong> with dynamic API menu filtering, slide-over cart with <code>TASTY20</code> discount checkout, persistent JSON storage, and Basic Auth <code>/admin</code> dashboard.</p>
+      <p><code>Node.js</code> · <code>Express 5</code> · <code>REST API</code> · <code>node:test</code></p>
       <p>
         <a href="https://restaurant-website-zb4j.onrender.com/"><img src="https://img.shields.io/badge/Live_Demo-38BDF8?style=flat-square&logo=render&logoColor=0D1117" alt="Live Demo" /></a>
         <a href="https://restaurant-website-zb4j.onrender.com/admin"><img src="https://img.shields.io/badge/Admin_Panel-A855F7?style=flat-square&logo=render&logoColor=FFFFFF" alt="Admin Panel" /></a>
@@ -101,8 +101,8 @@
   <tr>
     <td width="50%" valign="top">
       <h4>🌐 Personal Developer Portfolio</h4>
-      <p>Clean, fully responsive <strong>personal portfolio website</strong> showcasing my engineering background, visual skill proficiency bars, featured deployments, and integrated Web3Forms contact workflow.</p>
-      <p><code>HTML5</code> · <code>CSS3</code> · <code>Flexbox &amp; Grid</code> · <code>Netlify</code></p>
+      <p>Responsive <strong>personal portfolio website</strong> featuring Plus Jakarta Sans typography, categorized tech stack cards, 6-project showcase grid, scroll-spy navigation, and AJAX Web3Forms messaging.</p>
+      <p><code>HTML5</code> · <code>CSS3</code> · <code>JavaScript</code> · <code>Netlify</code></p>
       <p>
         <a href="https://nurudeen-ishola.netlify.app"><img src="https://img.shields.io/badge/Visit_Portfolio-38BDF8?style=flat-square&logo=netlify&logoColor=0D1117" alt="Visit Portfolio" /></a>
         <a href="https://github.com/nurudeenaishola-spec/My-Profile"><img src="https://img.shields.io/badge/Source_Code-1E293B?style=flat-square&logo=github&logoColor=FFFFFF" alt="Source Code" /></a>
@@ -110,8 +110,8 @@
     </td>
     <td width="50%" valign="top">
       <h4>📋 Appointment Setter Intake Form</h4>
-      <p>Structured, mobile-friendly <strong>client onboarding &amp; scheduling intake solution</strong> built to capture prospect targeting, campaign selling points, and booking criteria cleanly.</p>
-      <p><code>HTML5</code> · <code>CSS3</code> · <code>Responsive UI</code> · <code>GitHub Pages</code></p>
+      <p>Mobile-responsive, print-ready <strong>client intake form</strong> with interactive passport photo preview, HTML5 <strong>Canvas signature pad</strong>, semantic validation, and Print/Save-to-PDF support.</p>
+      <p><code>HTML5</code> · <code>CSS3</code> · <code>Canvas API</code> · <code>GitHub Pages</code></p>
       <p>
         <a href="https://nurudeenaishola-spec.github.io/Application-Form/"><img src="https://img.shields.io/badge/Live_Demo-38BDF8?style=flat-square&logo=github&logoColor=0D1117" alt="Live Demo" /></a>
         <a href="https://github.com/nurudeenaishola-spec/Application-Form"><img src="https://img.shields.io/badge/Source_Code-1E293B?style=flat-square&logo=github&logoColor=FFFFFF" alt="Source Code" /></a>
@@ -126,16 +126,16 @@
   <tr>
     <td width="50%" valign="top">
       <h4>📊 Student Performance Analysis</h4>
-      <p>Exploratory <strong>Python data analysis pipeline</strong> over 1,000 student examination records — computing statistical distributions, classifying performance tiers, and visualising subject trends.</p>
-      <p><code>Python</code> · <code>NumPy</code> · <code>Pandas</code> · <code>Matplotlib</code></p>
+      <p>End-to-end <strong>Python EDA, demographic study &amp; Streamlit dashboard</strong> over 1,000 exam records — including correlation heatmaps and <strong>scikit-learn</strong> predictive modeling (<strong>R² = 0.8804</strong>, MAE = 4.21).</p>
+      <p><code>Python</code> · <code>Pandas</code> · <code>scikit-learn</code> · <code>Streamlit</code></p>
       <p>
-        <a href="https://github.com/nurudeenaishola-spec/student-performance-analysis"><img src="https://img.shields.io/badge/Notebook_%26_Code-1E293B?style=flat-square&logo=jupyter&logoColor=F37626" alt="Notebook & Code" /></a>
+        <a href="https://github.com/nurudeenaishola-spec/student-performance-analysis"><img src="https://img.shields.io/badge/Notebook_%26_ML-1E293B?style=flat-square&logo=jupyter&logoColor=F37626" alt="Notebook & Code" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
       <h4>🎓 University GPA &amp; CGPA Calculator</h4>
-      <p>Crash-proof <strong>command-line academic calculator</strong> tailored for Nigerian universities on a 5.0 scale, supporting cumulative semester tracking, Honours classification, and <code>.txt</code> result export.</p>
-      <p><code>Python</code> · <code>CLI</code> · <code>5.0 Grading Scale</code> · <code>File I/O</code></p>
+      <p>Crash-proof <strong>CLI calculator supporting 5.0 &amp; 4.0 scales</strong> with decimal grading, exact total-point input, a <strong>Target CGPA Predictor</strong>, JSON semester history, and <code>unittest</code> coverage.</p>
+      <p><code>Python</code> · <code>CLI</code> · <code>5.0 / 4.0 Scale</code> · <code>unittest</code></p>
       <p>
         <a href="https://github.com/nurudeenaishola-spec/CGPA"><img src="https://img.shields.io/badge/Source_Code-1E293B?style=flat-square&logo=github&logoColor=FFFFFF" alt="Source Code" /></a>
       </p>
@@ -143,9 +143,9 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🎮 2-Player Terminal Tic-Tac-Toe</h4>
-      <p>Interactive <strong>command-line Tic-Tac-Toe game</strong> featuring live board rendering, crash-proof move validation, row/column/diagonal win &amp; draw detection, and replay loops.</p>
-      <p><code>Python</code> · <code>CLI Game</code> · <code>Input Validation</code></p>
+      <h4>🎮 Terminal Tic-Tac-Toe (Minimax AI)</h4>
+      <p>Terminal Tic-Tac-Toe featuring <strong>2-Player Local</strong> &amp; <strong>1-Player vs AI</strong> modes (Easy + unbeatable <strong>Minimax</strong> Hard mode), multi-round scoreboard, TTY colors, and automated tests.</p>
+      <p><code>Python</code> · <code>Minimax AI</code> · <code>CLI Game</code> · <code>unittest</code></p>
       <p>
         <a href="https://github.com/nurudeenaishola-spec/Game"><img src="https://img.shields.io/badge/Source_Code-1E293B?style=flat-square&logo=github&logoColor=FFFFFF" alt="Source Code" /></a>
       </p>
@@ -184,7 +184,7 @@
 <h3 align="center">🤝 Open to Collaborations &amp; Connect</h3>
 
 <p align="center">
-  Open to collaborating on <strong>responsive web applications</strong>, <strong>full-stack JavaScript/Node.js projects</strong>, <strong>Python data &amp; automation tools</strong>, and <strong>open-source student platforms</strong>.
+  Open to collaborating on <strong>responsive web applications</strong>, <strong>full-stack JavaScript/Node.js projects</strong>, <strong>Python data &amp; ML tools</strong>, and <strong>open-source student platforms</strong>.
 </p>
 
 <p align="center">
